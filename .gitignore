@@ -1,0 +1,43 @@
+# CodeIgniter 4
+app/Config/ENVIRONMENT
+.env
+.env.*
+
+# Writable directory (logs, cache, uploads, session, database)
+writable/logs/*
+writable/cache/*
+writable/session/*
+writable/uploads/*
+!writable/logs/.gitkeep
+!writable/cache/.gitkeep
+!writable/session/.gitkeep
+!writable/uploads/.gitkeep
+
+# Database - keep the .gitkeep, ignore actual db files and backups
+writable/database/*.db
+writable/database/*.db-wal
+writable/database/*.db-shm
+writable/database/backups/
+!writable/database/.gitkeep
+
+# Vendor
+vendor/
+
+# Node modules (if any)
+node_modules/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Tests
+app/Database/Migrations/tests/
+
+# Temp files
+*.log
+*.tmp
